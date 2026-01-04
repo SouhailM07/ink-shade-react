@@ -1,3 +1,10 @@
+import { Route, Routes } from "react-router-dom";
+import HomePage from "./components/pages/HomePage/HomePage";
+
 export default function App() {
-  return <div className="bg-red-400">sb</div>;
+  return (
+    <Routes>
+      <Route path="/" Component={HomePage} />
+    </Routes>
+  );
 }
