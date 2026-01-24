@@ -1,5 +1,5 @@
 import { useEffect, useState } from "react";
-import { useNavigate, useSearchParams } from "react-router-dom";
+import { useSearchParams } from "react-router-dom";
 import MyAside from "../../organisms/MyAside/MyAside";
 import Navbar from "../../organisms/Navbar/Navbar";
 import { getAllProducts, getAllCategories } from "../HomePage/Api";
