@@ -1,0 +1,1 @@
+export default function MySheet(){return <div>shadow component</div>}
